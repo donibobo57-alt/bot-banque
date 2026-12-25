@@ -1726,4 +1726,6 @@ client.on('guildMemberUpdate', async (oldM, newM) => {
   }
 });
 
+require('./fabuta-control/api')(client);
+
 client.login(TOKEN);
