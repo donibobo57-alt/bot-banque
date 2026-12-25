@@ -1,0 +1,23 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512">
+<defs>
+ <linearGradient id="bg" x2="0" y2="1"><stop stop-color="#fffaf4"/><stop offset="1" stop-color="#f8e6df"/></linearGradient>
+ <linearGradient id="orb" x2="0" y2="1"><stop stop-color="#e8bfd0"/><stop offset="1" stop-color="#bd91ae"/></linearGradient>
+ <filter id="shadow" x="-30%" y="-30%" width="160%" height="160%"><feGaussianBlur stdDeviation="7"/></filter>
+</defs>
+<rect width="512" height="512" rx="100" fill="url(#bg)"/>
+<g opacity=".17" stroke="#e9cfc5" stroke-width="2"><path d="M0 64H512M0 128H512M0 192H512M0 256H512M0 320H512M0 384H512M0 448H512M64 0V512M128 0V512M192 0V512M256 0V512M320 0V512M384 0V512M448 0V512"/></g>
+<g fill="#b8877e" opacity=".8"><path d="m44 75 8 18 18 8-18 8-8 18-8-18-18-8 18-8zM468 70l8 18 18 8-18 8-8 18-8-18-18-8 18-8zM54 448l9 20 20 9-20 9-9 20-9-20-20-9 20-9z"/></g>
+<g stroke="#805d56" stroke-width="7" stroke-linejoin="round" stroke-linecap="round">
+ <path fill="#fffaf4" d="M108 258Q72 221 76 156Q77 136 96 151L166 199Q198 165 256 165Q314 165 346 199L416 151Q435 136 436 156Q440 221 404 258Q431 318 388 363Q350 404 256 404Q162 404 124 363Q81 318 108 258Z"/>
+ <path fill="#f3e5dc" d="M89 164 160 211 122 270Q86 248 89 164ZM423 164 352 211 390 270Q426 248 423 164Z"/>
+ <path fill="#d79ca2" d="M145 218Q151 190 177 204L171 246Q151 250 145 218ZM367 218Q361 190 335 204L341 246Q361 250 367 218Z"/>
+ <path fill="#b99b8e" d="M155 259Q168 207 256 207Q344 207 357 259Q370 346 256 358Q142 346 155 259Z"/>
+ <path fill="#fffaf4" stroke="none" d="M153 259Q169 216 205 219L198 287 168 315ZM211 215Q256 192 286 219L278 292 224 290ZM294 219Q339 217 359 259L337 315 296 289Z"/>
+ <path fill="none" d="m190 294 29-8-19 25M293 286l29 8-10 17" stroke="#493a37" stroke-width="10"/>
+ <path fill="#d99fae" d="M242 323Q256 309 270 323Q258 343 242 323Z"/>
+</g>
+<g transform="translate(256 378)"><circle r="49" fill="url(#orb)" stroke="#fffaf4" stroke-width="8"/><path fill="#fffaf4" d="M-25-15Q-25-28 0-28Q25-28 25-12V8Q25 23 10 23H-8L-23 32V18Q-32 12-25-15Z"/><circle cx="-10" cy="-2" r="5" fill="#c59bb5"/><circle cx="10" cy="-2" r="5" fill="#c59bb5"/></g>
+<g fill="#fffaf4" stroke="#805d56" stroke-width="7" stroke-linejoin="round"><path d="m180 70 26 26 20-44 24 44 24-44 21 44 26-26-6 63-68 15-61-15z"/></g>
+<text x="256" y="458" font-family="Trebuchet MS,Arial,sans-serif" font-weight="900" font-size="54" text-anchor="middle" fill="#fffaf4" stroke="#805d56" stroke-width="13" paint-order="stroke">Fabuta</text>
+<text x="256" y="492" font-family="Trebuchet MS,Arial,sans-serif" font-weight="900" font-size="31" text-anchor="middle" fill="#d99fae" stroke="#805d56" stroke-width="7" paint-order="stroke">Control</text>
+</svg>
